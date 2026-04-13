@@ -144,16 +144,16 @@ Proactively update memory whenever you:
 
 | User phrase | Action | File |
 | :--- | :--- | :--- |
-| "update scope", "next phase", "project goals" | Update project vision, phases, or current focus | `agent-memory-system/product_scope.md` |
-| "log a bug", "fix bug", "bug squashed" | Record root cause, fix, and prevention notes | `agent-memory-system/bugs.md` |
-| "track decision", "ADR", "architectural choice" | Record an architectural decision | `agent-memory-system/decisions.md` |
-| "remember this", "key fact", "add config" | Store non-sensitive project constants | `agent-memory-system/key_facts.md` |
-| "update status", "work log", "ticket update" | Record completed work and URLs | `agent-memory-system/issues.md` |
-| "security fix", "vuln patched", "sast fix" | Record security findings and fixes | `agent-memory-system/security.md` |
-| "update stack", "add library", "dep upgrade" | Update tooling choices and versions | `agent-memory-system/tech_stack.md` |
-| "define term", "add glossary", "what is X" | Define domain terms and code mappings | `agent-memory-system/glossary.md` |
-| "update test", "add test script", "QA script" | Update test commands and manual checks | `agent-memory-system/testing.md` |
-| "rollover memory", "archive memory" | Archive older entries and reset active files | `agent-memory-system/archive/` |
+| "update scope", "change scope", "update roadmap", "reprioritize", "new milestone", "next phase", "project goals", "what are we building", "success criteria", "north star" | Update project vision, phases, or current focus | `agent-memory-system/product_scope.md` |
+| "log a bug", "fix bug", "bug squashed", "fixed issue", "root cause", "postmortem", "regression", "incident", "outage", "workaround", "prevent recurrence" | Record root cause, fix, and prevention notes | `agent-memory-system/bugs.md` |
+| "track decision", "decision log", "record decision", "ADR", "architectural choice", "architecture decision", "why did we choose", "trade-off", "rationale", "revisit decision", "supersede ADR" | Record an architectural decision | `agent-memory-system/decisions.md` |
+| "remember this", "key fact", "config detail", "add config", "port number", "base URL", "endpoint", "service name", "env var name", "local setup", "path convention" | Store non-sensitive project constants | `agent-memory-system/key_facts.md` |
+| "update status", "progress update", "status report", "work log", "work summary", "ticket update", "what did we ship", "release note", "milestone done", "done today" | Record completed work and URLs | `agent-memory-system/issues.md` |
+| "security fix", "security finding", "vulnerability", "CVE", "dependency vuln", "secret leak", "credential", "security review", "threat model", "vuln patched", "sast fix" | Record security findings and fixes | `agent-memory-system/security.md` |
+| "update stack", "dependency", "library", "package", "upgrade", "bump version", "tooling change", "CI change", "add linter", "dep upgrade" | Update tooling choices and versions | `agent-memory-system/tech_stack.md` |
+| "define term", "add glossary", "what is X", "terminology", "what do we call", "naming", "domain term", "canonical name" | Define domain terms and code mappings | `agent-memory-system/glossary.md` |
+| "update test", "how do I test", "how to reproduce", "test plan", "QA steps", "manual test", "smoke test", "regression test", "test command", "add test script", "QA script" | Update test commands and manual checks | `agent-memory-system/testing.md` |
+| "rollover memory", "roll over", "archive memory", "archive old entries", "too big", "cleanup memory", "trim file" | Archive older entries and reset active files | `agent-memory-system/archive/` |
 
 ## Archiving
 
