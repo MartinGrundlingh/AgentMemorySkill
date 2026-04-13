@@ -11,3 +11,12 @@
 > - Prevention notes (how to avoid in future)
 >
 > See [security_template.md](references/security_template.md) for examples.
+
+## Entries
+
+### YYYY-MM-DD - <short title>
+- **Vulnerability**: <type + severity>
+- **Source**: <tool/source>
+- **Issue**: <brief description>
+- **Solution**: <fix applied>
+- **Prevention**: <how to avoid in future>

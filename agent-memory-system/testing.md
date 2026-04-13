@@ -8,3 +8,30 @@
 > - Defining or revising critical user-flow verification steps
 >
 > See [testing_template.md](references/testing_template.md) for a suggested structure and examples.
+
+## 1. Automated Testing Strategy
+
+### Unit Tests
+- **Scope**:
+- **Framework**:
+- **Command**:
+- **When to Run**:
+
+### Integration Tests
+- **Scope**:
+- **Framework**:
+- **Command**:
+- **When to Run**:
+
+### End-to-End (E2E) Tests
+- **Scope**:
+- **Framework**:
+- **Command**:
+- **When to Run**:
+
+## 2. Manual QA Scripts
+
+### Script: <name>
+1. 
+2. 
+3. 

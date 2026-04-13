@@ -1,5 +1,7 @@
 # File Formats
 
+**Canonical:** `SKILL.md` is the canonical source for agent behavior. If this document conflicts with `SKILL.md`, follow `SKILL.md`.
+
 This section summarizes the intended contents of each file. Use the templates in `agent-memory-system/references/` as examples.
 
 ## tech_stack.md

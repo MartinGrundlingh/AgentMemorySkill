@@ -75,5 +75,5 @@ Use bullet lists for simplicity. This is NOT a replacement for your ticket syste
 - Update status if work gets blocked or resumed
 - Optional: Group by week or sprint for better organization
 - Don't duplicate ticket details - link to source of truth
-- Clean out very old entries periodically (3+ months)
+- When the file becomes hard to scan (rule of thumb: ~500+ lines), archive older entries into `agent-memory-system/archive/` and keep the active file focused on recent/still-relevant items
 - Include multiple ticket sources as appropriate

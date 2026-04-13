@@ -12,7 +12,7 @@ Each bug entry should include:
 - Solution or fix applied
 - Any prevention notes (optional)
 
-Use bullet lists for simplicity. Older entries can be manually removed when they become irrelevant.
+Use bullet lists for simplicity. Older entries should be archived when the file becomes hard to scan.
 
 ## Example Entries
 
@@ -40,4 +40,4 @@ Use bullet lists for simplicity. Older entries can be manually removed when they
 - Focus on what was learned, not exhaustive details
 - Include enough context for future reference
 - Date entries so you know how recent the issue is
-- Periodically clean out very old entries (6+ months)
+- When the file becomes hard to scan (rule of thumb: ~500+ lines), archive older entries into `agent-memory-system/archive/` and keep the active file focused on recent/still-relevant items

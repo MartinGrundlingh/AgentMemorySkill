@@ -8,3 +8,15 @@
 > - Renaming variables/types to align with business language
 >
 > See [glossary_template.md](references/glossary_template.md) for examples and a recommended table format.
+
+## Terms
+
+| Term | Definition | Code Usage | Synonyms/Notes |
+| :--- | :--- | :--- | :--- |
+|  |  |  |  |
+
+## Adding New Terms
+
+- Check if the term already exists or has a synonym.
+- Add the term in alphabetical order.
+- Ensure the "Code Usage" reflects the actual implementation.

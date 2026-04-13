@@ -7,7 +7,15 @@ description: "Provides a portable, disk-based project memory system. Invoke when
 
 This skill provides a lightweight, repo-local "memory system" stored in `agent-memory-system/`. It's designed to be committed to version control and used by humans and AI agents to keep decisions and project context consistent across sessions.
 
-See `agent-memory-system/README.md` in the project repository for the comprehensive user guide.
+**Canonical:** `SKILL.md` is the canonical source for agent behavior (read-first/update-last workflow, file roles, maintenance rules). If any other document conflicts with `SKILL.md`, follow `SKILL.md`.
+
+Other documents in this repository are onboarding pointers:
+
+- `README.md` (repo overview)
+- `docs/setup.md` (installation pointers)
+- `docs/usage.md` (workflow overview)
+- `docs/format.md` (file format summary)
+- `agent-memory-system/README.md` (memory folder overview)
 
 ## Use This Skill When
 

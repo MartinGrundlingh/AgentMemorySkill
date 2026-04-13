@@ -4,6 +4,8 @@ This directory is the **repo-local “long-term memory”** for a project. It is
 
 This folder is meant to be committed to the target repository and treated as a shared source of truth for humans and agents.
 
+**Canonical (agent behavior):** `SKILL.md` is the canonical source for agent behavior. If this guide conflicts with `SKILL.md`, follow `SKILL.md`.
+
 ---
 
 ## Directory Structure & File Reference
@@ -24,70 +26,24 @@ This folder is meant to be committed to the target repository and treated as a s
 
 ---
 
-## How To Use This System (Optimal Workflow)
+## How To Use This System
 
-This system works best when it is part of a consistent loop: **Read-first → Work → Update-last**.
+Follow the workflow in `SKILL.md` as the canonical reference for agent behavior.
 
-### Start of a Session (Read-First)
+Minimal loop:
 
-Read these before proposing changes or writing code:
-
-- `product_scope.md` (what success means, what phase we are in)
-- `tech_stack.md` (what tools we are using, versions, constraints)
-- `decisions.md` (why the code is shaped this way)
-
-Depending on the task, also read:
-
-- `key_facts.md` (ports, URLs, paths, non-sensitive constants)
-- `testing.md` (how to run tests, how to do manual QA)
-- `glossary.md` (canonical domain terms and naming)
-- `security.md` (known security constraints or prior fixes)
-
-### During Work (Consult + Stay Aligned)
-
-- If a choice affects architecture, check `decisions.md` and record a new ADR if it’s a meaningful fork.
-- If you learn a new invariant (ports, paths, service names), add it to `key_facts.md`.
-- If you introduce a new domain concept or canonical name, add it to `glossary.md`.
-- If you change how the system is tested, update `testing.md`.
-- If you fix a non-trivial bug, record it in `bugs.md` with root cause + prevention.
-
-### End of a Session (Update-Last)
-
-Make the memory “pay rent” by recording what changed:
-
-- Scope/phase changed: update `product_scope.md`
-- Decision made: update `decisions.md`
-- Bug fixed: update `bugs.md`
-- Work completed: update `issues.md`
-- Tooling/deps changed: update `tech_stack.md`
-- Tests/QA changed: update `testing.md`
-- Security fix: update `security.md`
+- Read-first: `product_scope.md`, `tech_stack.md`, `decisions.md`
+- Update-last: update the relevant `agent-memory-system/*.md` file(s) with concise, dated entries
 
 ---
 
-## Writing Rules (So It Stays Useful)
+## Rules
 
-- Prefer short, factual bullet points over prose.
-- Always include dates for time-dependent entries (YYYY-MM-DD).
-- Link to tickets/PRs/issues/docs when possible.
-- Record outcomes and constraints; avoid speculation.
-- Keep “active” files scannable; archive older content when they grow large.
+Follow `SKILL.md` for writing rules, security requirements, and archiving guidance.
 
-### Security Rule (Non-Negotiable)
+## Templates
 
-Never store secrets in this folder:
-
-- No passwords, API keys, tokens, private keys, cookies, or session identifiers.
-- Use `.env` and a secret manager for secrets.
-
----
-
-## Canonical References (Templates)
-
-To keep rules consistent over time, treat these as the canonical sources inside this folder:
-
-- How to structure each memory file: `references/` (templates)
-- Default workflow: `product_scope.md` + `tech_stack.md` + `decisions.md` first, update relevant files last
+Use `references/` for templates for each memory file.
 
 ---
 
@@ -216,7 +172,7 @@ Use this as a lightweight changelog and “what was accomplished”.
 Example:
 
 ```md
-- 2026-04-13: Added product scope memory and integrated it into read-first workflow. (PR: <link>)
+- 2026-04-13: Added product scope memory and integrated it into read-first workflow. PR: https://example.com/pull/123
 ```
 
 ### security.md (Security Notes and Fixes)
@@ -233,11 +189,7 @@ Example:
 
 ## Archiving (When Files Get Too Large)
 
-If a file becomes hard to scan (rule of thumb: ~500+ lines), archive older entries:
-
-1. Move older entries into a dated file in `archive/` (example: `issues_2026-04.md`).
-2. Keep the active file focused on recent or still-relevant entries.
-3. When searching for context, check both the active file and relevant archives.
+Follow `SKILL.md` for archiving guidance.
 
 ---
 
@@ -247,16 +199,7 @@ If your agent/tool supports instruction files, this snippet is a good baseline:
 
 ```text
 Project uses a repo-local memory system in agent-memory-system/.
-At the start of work, read agent-memory-system/product_scope.md, agent-memory-system/tech_stack.md and agent-memory-system/decisions.md.
-Use agent-memory-system/key_facts.md for non-sensitive config facts and agent-memory-system/testing.md for commands.
-When you change scope/phase, fix bugs, make decisions, learn key facts, change testing, or complete work, update the relevant agent-memory-system/*.md file with concise, dated entries.
+Read and follow SKILL.md for the workflow, file roles, and update rules.
 Never store secrets in agent-memory-system/.
 ```
 
----
-
-## Quick Rules (Short Version)
-
-- Start of work: read `product_scope.md`, `tech_stack.md` and `decisions.md`
-- End of work: update the relevant memory file(s) with concise, dated entries
-- Never store secrets (passwords, API keys, tokens, private keys) in this folder
