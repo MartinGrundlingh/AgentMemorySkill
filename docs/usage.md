@@ -4,6 +4,7 @@
 
 Read these before you write code or propose changes:
 
+- `agent-memory-system/product_scope.md`
 - `agent-memory-system/tech_stack.md`
 - `agent-memory-system/decisions.md`
 
@@ -17,6 +18,7 @@ Depending on the task, also read:
 
 Update the relevant file(s) with concise, dated entries:
 
+- Scope/phase changed: `agent-memory-system/product_scope.md`
 - Bug fixed: `agent-memory-system/bugs.md`
 - Architectural decision: `agent-memory-system/decisions.md`
 - New/changed "facts" (non-sensitive): `agent-memory-system/key_facts.md`

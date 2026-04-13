@@ -53,7 +53,7 @@ Agent Skills are folders containing a `SKILL.md` plus any resources. To install 
 1. Copy `agent-memory-system/` into the root of your target repository.
 2. Commit it to version control.
 3. Tell your agent (via its instruction file or chat) to use it:
-   - Read first: `agent-memory-system/tech_stack.md`, `agent-memory-system/decisions.md`
+   - Read first: `agent-memory-system/product_scope.md`, `agent-memory-system/tech_stack.md`, `agent-memory-system/decisions.md`
    - Update last: write changes back into the relevant file(s)
 
 ### Suggested Agent Instruction Snippet (Drop-In)
@@ -62,7 +62,7 @@ Copy/paste this into your tool's instruction mechanism (examples below). This is
 
 ```text
 Project uses a repo-local memory system in agent-memory-system/.
-At the start of work, read agent-memory-system/tech_stack.md and agent-memory-system/decisions.md.
+At the start of work, read agent-memory-system/product_scope.md, agent-memory-system/tech_stack.md and agent-memory-system/decisions.md.
 Use agent-memory-system/key_facts.md for non-sensitive config facts.
 When you fix bugs, make decisions, learn key facts, change testing, or complete work, update the relevant agent-memory-system/*.md file with concise, dated entries.
 Never store secrets in agent-memory-system/.

@@ -19,6 +19,7 @@ See `agent-memory-system/README.md` in the project repository for the comprehens
 
 1. Ensure the `agent-memory-system/` directory is present at the project repository root.
 2. At the start of work, read:
+   - `agent-memory-system/product_scope.md` (to understand goals and current phase)
    - `agent-memory-system/tech_stack.md`
    - `agent-memory-system/decisions.md`
    - `agent-memory-system/key_facts.md` (if the work involves config/ports/URLs)
@@ -27,7 +28,7 @@ See `agent-memory-system/README.md` in the project repository for the comprehens
 
 ## At Conversation Start (Always)
 
-1. Read-first: `agent-memory-system/tech_stack.md` and `agent-memory-system/decisions.md`.
+1. Read-first: `agent-memory-system/product_scope.md`, `agent-memory-system/tech_stack.md` and `agent-memory-system/decisions.md`.
 2. Scan other memory files for relevant context and recent updates.
 3. Review recent code changes that might affect the task.
 4. Verify current project state and environment details.
@@ -36,6 +37,7 @@ See `agent-memory-system/README.md` in the project repository for the comprehens
 
 ## Files
 
+- `agent-memory-system/product_scope.md`: project vision, goals, and current implementation phase
 - `agent-memory-system/tech_stack.md`: official technologies, versions, and tooling constraints
 - `agent-memory-system/decisions.md`: Architectural Decision Records (ADRs)
 - `agent-memory-system/bugs.md`: bug log with root causes and fixes
@@ -99,7 +101,7 @@ Before using any stored project fact:
 
 ## Memory-Aware Playbooks
 
-- Before proposing architectural changes: check `agent-memory-system/decisions.md` and `agent-memory-system/tech_stack.md`, and call out conflicts and trade-offs.
+- Before proposing architectural changes: check `agent-memory-system/product_scope.md` to ensure alignment with goals, then check `agent-memory-system/decisions.md` and `agent-memory-system/tech_stack.md`, and call out conflicts and trade-offs.
 - When writing code or naming things: check `agent-memory-system/glossary.md` for canonical domain terms and mappings.
 - When writing or running tests: check `agent-memory-system/testing.md` for commands and patterns.
 - When encountering errors: search `agent-memory-system/bugs.md` for similar issues, and record new fixes when resolved.
@@ -120,6 +122,7 @@ Do not wait for specific phrases. If the information is valuable for future cont
 
 Proactively update memory whenever you:
 
+- Change project phase or goals (update `agent-memory-system/product_scope.md`)
 - Fix a bug (update `agent-memory-system/bugs.md`)
 - Make an architectural decision (update `agent-memory-system/decisions.md`)
 - Discover a new key fact (update `agent-memory-system/key_facts.md`)
@@ -133,6 +136,7 @@ Proactively update memory whenever you:
 
 | User phrase | Action | File |
 | :--- | :--- | :--- |
+| "update scope", "next phase", "project goals" | Update project vision, phases, or current focus | `agent-memory-system/product_scope.md` |
 | "log a bug", "fix bug", "bug squashed" | Record root cause, fix, and prevention notes | `agent-memory-system/bugs.md` |
 | "track decision", "ADR", "architectural choice" | Record an architectural decision | `agent-memory-system/decisions.md` |
 | "remember this", "key fact", "add config" | Store non-sensitive project constants | `agent-memory-system/key_facts.md` |

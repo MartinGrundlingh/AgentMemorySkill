@@ -17,6 +17,7 @@ It also includes an Agent Skills-compatible [SKILL.md](SKILL.md) that describes 
 1. Copy `agent-memory-system/` into the root of your target repository.
 2. Commit it to version control.
 3. Add a short instruction for your agent/tooling to always read these first:
+   - `agent-memory-system/product_scope.md`
    - `agent-memory-system/tech_stack.md`
    - `agent-memory-system/decisions.md`
 
@@ -31,7 +32,7 @@ See [docs/setup.md](docs/setup.md) for concrete examples (Trae, Claude Code, Cop
 
 ## How To Use
 
-- Start of work: read `agent-memory-system/tech_stack.md` and `agent-memory-system/decisions.md`.
+- Start of work: read `agent-memory-system/product_scope.md`, `agent-memory-system/tech_stack.md` and `agent-memory-system/decisions.md`.
 - During work: consult `key_facts.md`, `testing.md`, and `glossary.md` as needed.
 - End of work: update the relevant file(s) with concise, dated entries.
 

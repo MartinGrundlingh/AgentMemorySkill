@@ -10,6 +10,7 @@ This folder is meant to be committed to the target repository and treated as a s
 
 | File | Purpose | When to Update |
 | :--- | :--- | :--- |
+| **`product_scope.md`** | **Project Vision & Roadmap**. Tracks the problem, end goals, and current phase. | When project goals shift, or when advancing to a new implementation phase. |
 | **`tech_stack.md`** | **The Single Source of Truth** for libraries, versions, and tools. | When adding a library, upgrading a version, or changing a tool. |
 | **`decisions.md`** | **Architectural Decision Records (ADRs)**. The "Why" behind the code. | When making a significant technical choice (e.g., "Choose option A over option B"). |
 | **`bugs.md`** | A knowledge base of **fixed bugs** and their solutions. | After fixing a tricky, recurring, or complex bug to prevent regression. |
@@ -28,10 +29,10 @@ This folder is meant to be committed to the target repository and treated as a s
 To keep rules consistent over time, treat these as the canonical sources inside this folder:
 
 - How to structure each memory file: `references/` (templates)
-- Default workflow: `tech_stack.md` + `decisions.md` first, update relevant files last
+- Default workflow: `product_scope.md` + `tech_stack.md` + `decisions.md` first, update relevant files last
 
 ## Quick Rules
 
-- Start of work: read `tech_stack.md` and `decisions.md`
+- Start of work: read `product_scope.md`, `tech_stack.md` and `decisions.md`
 - End of work: update the relevant memory file(s) with concise, dated entries
 - Never store secrets (passwords, API keys, tokens, private keys) in this folder
