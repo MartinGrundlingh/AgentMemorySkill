@@ -2,7 +2,7 @@
 
 This repository folder contains a portable, repo-local "memory system" you can drop into a codebase so humans and AI agents can keep key project context consistent across sessions.
 
-Version: 1.0.6
+Version: 1.0.7
 
 **Canonical:** [SKILL.md](SKILL.md) is the canonical source for agent behavior. If any other document conflicts with `SKILL.md`, follow `SKILL.md`.
 
